@@ -27,7 +27,7 @@ Returns connection schedules for a specified country and city at a given date. T
 | Name      | In    | Type   | Required | Description                                                                                  | Example            |
 |-----------|-------|--------|----------|----------------------------------------------------------------------------------------------|--------------------|
 | `country` | path  | string | Yes      | The name of the country (e.g., "switzerland").                                               | `switzerland`      |
-| `station` | path  | string | Yes      | Name or ID of the station (e.g., `Yverdon-les-Bains` or `<code>8504200</code>`).             | `zurich`           |
+| `station` | path  | string | Yes      | Name or ID of the station (e.g., `Yverdon-les-Bains` or `8504200`).             | `zurich`           |
 | `date`    | query | string | Yes      | Date in the format `MM/DD/YYYY`.                                                            | `12/12/2024`       |
 
 #### Headers
