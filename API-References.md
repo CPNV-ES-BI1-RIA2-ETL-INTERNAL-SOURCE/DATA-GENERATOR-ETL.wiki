@@ -1,6 +1,6 @@
 ## Stationboard
 
-## Version: 1.0.2
+**Version: 1.0.2**
 
 ### Description
 API documentation for retrieving station timetables, supporting both JSON and PDF formats.
