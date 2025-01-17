@@ -1,6 +1,6 @@
 # Stationboard
 
-**Version: 1.0.2**
+**Version: 1.0.3**
 
 ### Description
 API documentation for retrieving station timetables, supporting both JSON and PDF formats.
@@ -13,7 +13,7 @@ API documentation for retrieving station timetables, supporting both JSON and PD
 
 ## Endpoints
 
-### **GET** `/api/stationboard/{country}/{station}`
+### **GET** `/api/v1/stationboard/{country}/{station}`
 
 #### Summary
 Retrieve timetables for a specified country and station.
@@ -26,7 +26,7 @@ Returns connection schedules for a specified country and city at a given date. T
 #### Parameters
 | Name      | In    | Type   | Required | Description                                                                                  | Example            |
 |-----------|-------|--------|----------|----------------------------------------------------------------------------------------------|--------------------|
-| `country` | path  | string | Yes      | The name of the country (e.g., "switzerland").                                               | `switzerland`      |
+| `country` | path  | string | Yes      | Code iso of the country (e.g., "CH").                                               | `CH`      |
 | `station` | path  | string | Yes      | Name or ID of the station (e.g., `Yverdon-les-Bains` or `8504200`).             | `zurich`           |
 | `date`    | query | string | Yes      | Date in the format `MM/DD/YYYY`.                                                            | `12/12/2024`       |
 
